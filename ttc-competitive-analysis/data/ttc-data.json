@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10",
+  "last_checked": "2026-12-11",
   "status": "Auto-update: TTC source page checked",
   "source_url": "https://ttc.kz/ru/b2c/",
   "effective_date": "2026-06-01",
@@ -64,7 +64,7 @@
       "three_3y": 8499
     }
   ],
-  "source_hash": "f4add733584608574b7b558778326f7ee76c7d8bf57e683379940f7b9e4e9633",
+  "source_hash": "fbf60b6713143616beac314da3843d6454451430a35e1414a42d8941ec686bbc",
   "source_markers": {
     "has_ttc_box": true,
     "has_discount_promo": true,
